@@ -1,0 +1,21 @@
+{
+  "name": "birthright-installation-preview",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.2"
+  },
+  "scripts": {
+    "prepare-model": "node prepare.mts",
+    "start": "node server.mts",
+    "test": "node --test check.test.mts",
+    "compare": "node compare.mts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@huggingface/transformers": "3.8.1",
+    "esbuild": "0.28.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
