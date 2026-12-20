@@ -1,6 +1,6 @@
 # Six months with one community
 
-We’re seeking **US$321,400** for [Community One](PLAN.md), a six-month pilot with one off-grid community of 50 to 500 residents. We’ve budgeted $162,500 for the shared platform, $133,900 for work with the host and $25,000 in reserve. The six months start once we have funding and a host agreement. All figures are estimates. We’ll confirm prices with the host, record any use of the reserve and publish actual costs alongside the budget.
+We’re seeking **US$379,182** for [Community One](PLAN.md), a six-month pilot with one off-grid community of 50 to 500 residents. We’ve budgeted $162,500 for the shared platform, $191,682 for work with the host and $25,000 in reserve. The six months start once we have funding and a host agreement. All figures are estimates. We’ll confirm prices with the host, record any use of the reserve and publish actual costs alongside the budget.
 
 [Team](#who-does-the-work) · [Community equipment](#community-equipment-and-setup) · [Costs after the pilot](#what-another-community-would-pay)
 
@@ -23,13 +23,13 @@ We’re seeking **US$321,400** for [Community One](PLAN.md), a six-month pilot w
 | --- | ---: |
 | Pilot lead, including employer costs | $80,500 |
 | Participation grants and residents’ time | $5,000 |
-| Community equipment and setup | $30,000 |
+| Community equipment and setup | $86,993 |
 | Two visits by two team members | $16,000 |
-| Six months of backups, power and internet | $800 |
+| Six months of backups, power and internet | $1,589 |
 | Caretaker stipends for six months after handover | $1,600 |
-| **Work with the host** | **$133,900** |
+| **Work with the host** | **$191,682** |
 
-The platform and work with the host total $296,400. We’ve added a $25,000 reserve for price changes, exchange rates and unexpected site work. That brings the six-month project to **$321,400**. Our lead engineer and pilot lead will support the first host during the project. We’ll stay on call for six months after handover. The $1,600 pays two caretakers about $133 a month each over that time. We’ll agree on a longer support budget with the host before handover.
+The platform and work with the host total $354,182. We’ve added a $25,000 reserve for price changes, exchange rates and unexpected site work. That brings the six-month project to **$379,182**. Our lead engineer and pilot lead will support the first host during the project. We’ll stay on call for six months after handover. The $1,600 pays two caretakers about $133 a month each over that time. We’ll agree on a longer support budget with the host before handover.
 
 ### Who does the work?
 
@@ -62,7 +62,7 @@ We’ll reimburse documented costs and exclude anything the company already pays
 
 The separate $15,000 covers short assignments such as interface design, translation and training materials. We’ll agree on a deliverable and price before commissioning each job. Hardware trials, accessibility and language testing, the privacy review and installation have separate budgets.
 
-The reserve is about 8.4% of planned spending. Before ordering, we’ll check payroll, travel, insurance and site quotes. If the gap exceeds the reserve, we’ll revise the scope or secure more funding before committing.
+The reserve is about 7.1% of planned spending. Before ordering, we’ll check payroll, travel, insurance and site quotes. If the gap exceeds the reserve, we’ll revise the scope or secure more funding before committing.
 
 The community decides how to use the $5,000 for participation grants and residents’ time. The host also keeps the installed system. We’ll record the transfer separately from the team’s reusable equipment.
 
@@ -82,15 +82,17 @@ Each founder gets a new laptop. We’ll keep this equipment for future projects.
 
 ### Community equipment and setup
 
+We’ve allowed for 25 of 500 residents searching long records at once. At four active chats per computer, six machines could serve 24 people. The seventh covers the last person. Each computer needs its own memory. We’ll [test response times](INSTALLATION.md#sizing-for-the-busiest-hour) with the host before ordering.
+
 | Item | Budget |
 | --- | ---: |
-| Mac Studio with 256 GB of memory, rounded from $9,499 | $9,500 |
+| Seven Mac Studios with 256 GB each at $9,499 | $66,493 |
 | Backup power and electrical work | $4,000 |
 | Wi-Fi, cabling and shared devices for residents | $3,000 |
 | Encrypted SSD, on-site backup drive and cloud backup setup | $2,500 |
 | Installer for hardware setup, recovery drills and training | $6,000 |
 | Delivery, taxes and spare parts | $5,000 |
-| **Total** | **$30,000** |
+| **Total** | **$86,993** |
 
 ### Travel and running costs
 
@@ -109,47 +111,37 @@ The $8,400 for AI subscriptions is included in the platform budget. Our engineer
 
 We’ll keep private contributions, credentials and real backups out of both tools. The community system runs independently of these subscriptions. We’ll confirm prices and taxes before purchase. Each month we’ll check usage and whether the tools save review time without increasing mistakes. We’ll switch to cheaper plans if they meet the same needs.
 
-The first host’s $800 allowance covers half of the annual budget below. It assumes a larger installation, a separate internet connection and more recovery testing than the calculator’s starting example. The $1,600 annual estimate here is separate from the $1,600 in caretaker stipends for the six months after handover.
+We’ve allowed 100 watts per computer and 150 watts for shared equipment and power losses. At 850 watts around the clock, the site would use 7,446 kWh a year. Measure the actual load and confirm local rates before purchase.
 
 | Community running costs | Annual budget |
 | --- | ---: |
-| Encrypted cloud backups, about $168 for 2 TB for a year and $332 for recovery tests and transfers | $500 |
-| Power and internet, assuming an average load of 250 watts at $0.30 per kWh ($657) and $443 for connectivity | $1,100 |
-| **Total** | **$1,600** |
+| Electricity at $0.30 per kWh | $2,234 |
+| Internet | $443 |
+| Encrypted backups ($168 for 2 TB) and recovery tests and transfers ($332) | $500 |
+| **Total** | **$3,177** |
+
+Six months comes to $1,589 rounded up. Caretaker stipends are separate.
 
 ### What another community would pay
 
-The pilot’s $30,000 installation budget includes an installer, training, electrical work and Wi-Fi equipment. The calculator assumes residents can install and maintain one computer themselves. It excludes software development. We’ll test how many people can use the computer at once before recommending equipment.
+The [calculator](https://www.ourbirthrightai.com/sovereign-ai/#costs) assumes existing Wi-Fi and internet. Residents install and maintain the system. Basic setup adds $1,500 per site ($800 for drives, $400 for backup power and $300 for cables, delivery and taxes). Community One replaces that allowance with $20,500 for site equipment, installation and training. That explains the $19,000 difference for the same seven computers.
 
-| If residents handle installation and upkeep | USD |
-| --- | ---: |
-| Computer | $3,000 |
-| Data drive and separate backup drive | $800 |
-| Backup power | $400 |
-| Cables, delivery and taxes | $300 |
-| **One-time setup** | **$4,500** |
-| Annual running costs for 50 residents at the starting settings | $196 |
-| **First year for 50 residents** | **$4,696** |
-
-For sites that can use the smaller computer, our targets are under $5,000 for setup and $200 to $600 a year for electricity and backups. These are planning targets. The calculator uses the selected power and storage settings, so its estimate can fall outside that range. At 50 residents the annual estimate includes $152 for electricity, $4 for cloud storage and $40 for recovery checks and transfers.
-
-The community hosts the app, sign-in, Convex database and AI on its computer. The estimate assumes existing internet and Wi-Fi, no per-question fee and no Birthright subscription. Running the database locally puts its cost in equipment, power and upkeep. Price any separate hosted server independently. Reusing a suitable computer brings setup to $1,500.
+| Scenario | Residents | Peak chats | Computers | Setup | Annual | First year |
+| --- | ---: | ---: | --- | ---: | ---: | ---: |
+| Village | 50 | 3 | 1 × 128 GB Spark | $8,450 | $196 | $8,646 |
+| School morning | 100 | 20 | 5 × 128 GB Spark | $36,250 | $806 | $37,056 |
+| Large community | 500 | 25 | 7 × 128 GB Spark | $50,150 | $1,145 | $51,295 |
+| Community One workload with basic setup | 500 | 25 | 7 × 256 GB Mac Studio | $67,993 | $1,145 | $69,138 |
 
 #### How the calculator works
 
-The [calculator](https://www.ourbirthrightai.com/sovereign-ai/#costs) covers 50 to 500 residents. It estimates costs for the equipment selected. Resident count determines storage and the cost per person, while simultaneous use determines computing capacity. Budget separately if the site needs more Wi-Fi access points, computers, storage, bandwidth or paid support. Get quotes for those before relying on the total.
+Allow for 5% of residents asking at once, or 20% for the school morning. Round up to whole people. Each machine needs at least 124 GB of RAM. Allow 110 GB for the model and system, then 4 GB per short question or 14 GB per long conversation. Divide the remaining memory by the per-chat allowance and round down. Limit each computer to four chats until tests show what residents find acceptable. Divide peak chats by that capacity and round up to whole computers. The calculator compares the three listed models and suggests the lowest total hardware price.
 
-- **Electricity.** The [U.S. Energy Information Administration](https://www.eia.gov/EnergyExplained/electricity/prices-and-factors-affecting-prices.php) reported a 2025 residential average of $0.173 per kWh. We start at 100 watts. Multiply average watts by 8,760 hours, divide by 1,000 and multiply by the local price per kWh. Measure the whole installation, including drives and battery losses.
+- **Electricity.** The [U.S. Energy Information Administration](https://www.eia.gov/EnergyExplained/electricity/prices-and-factors-affecting-prices.php) reported a 2025 residential average of $0.173 per kWh. We start at 100 watts per computer. Multiply the combined average watts by 8,760 hours, divide by 1,000 and multiply by the local price per kWh. Measure the whole installation, including drives and battery losses.
 - **Storage.** Start with 1 GB per resident, including shared files, the database and search index. After the first upload, we plan to send only new or changed data using [restic](https://restic.readthedocs.io/en/stable/040_backup.html). We’ve assumed 1% changes each day. Adjust this once we’ve measured actual uploads.
 - **Backup bill.** To restore any of seven nights, allow for the current collection plus six days of changes. On a dedicated [Backblaze B2 account](https://www.backblaze.com/cloud-storage/pricing), subtract the first 10 GB free, divide by 1,000 and multiply by $6.95 per TB per 30 days and by 365/30. Round power and storage separately to whole dollars. Allow $40 for recovery checks and transfers.
 
-- **Equipment.** Compare [NVIDIA’s DGX Spark](https://marketplace.nvidia.com/en-us/enterprise/personal-ai-supercomputers/dgx-spark/) with B&H’s [256 GB](https://www.bhphotovideo.com/c/product/1997816-REG/apple_ms_m5u_05_mac_studio_m5_ultra.html/accessories/91834) and [512 GB Mac Studio](https://www.bhphotovideo.com/c/buy/mac-studio/ci/52937/cp/13236%2B9028%2B13441%2B27801%2B52937/pn/2) listings. The [installation guide](INSTALLATION.md) lists the computer prices used on 17 December 2026. Add $1,500 to the selected computer price for setup. Set power separately. The smaller computer, other setup costs and optional expenses are our estimates.
-
-| Residents | First upload | Each night after that | Storage for seven nights | Annual cost | First year with setup | Monthly share excluding setup |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 50 | 50 GB | 500 MB | 53 GB | $196 | $4,696 | $0.33 |
-| 100 | 100 GB | 1 GB | 106 GB | $200 | $4,700 | $0.17 |
-| 500 | 500 GB | 5 GB | 530 GB | $236 | $4,736 | $0.04 |
+- **Equipment.** Compare [NVIDIA’s DGX Spark](https://marketplace.nvidia.com/en-us/enterprise/personal-ai-supercomputers/dgx-spark/) with B&H’s [256 GB](https://www.bhphotovideo.com/c/product/1997816-REG/apple_ms_m5u_05_mac_studio_m5_ultra.html/accessories/91834) and [512 GB Mac Studio](https://www.bhphotovideo.com/c/buy/mac-studio/ci/52937/cp/13236%2B9028%2B13441%2B27801%2B52937/pn/2) listings. The [installation guide](INSTALLATION.md) lists the computer prices used on 17 December 2026. The $3,000 alternative is an allowance for a locally sourced machine. Confirm the price and capacity with the supplier. Budget separately for extra backup power, networking or storage if the site needs it.
 
 These estimates assume the collection stays roughly the same size. Files that people add and keep increase future costs. Extra space for backup records, older versions awaiting removal and provider charges for recovery can also change the bill. Measure what’s stored and sent, check whether uploads finish overnight and practise a [full recovery](RECOVERY.md) before relying on the system.
 
@@ -166,4 +158,4 @@ The calculator starts with these options off. Adding all four costs $8,303 a yea
 
 Agree who manages access, installs updates, checks backups and handles failures, even if nobody charges for that work. Confirm how to replace a failed machine before installation. Actual repairs may exceed the fund. Get local quotes for training and site work.
 
-Repeating the full pilot installation would cost an estimated $30,000 for equipment and setup. Get quotes and check the power and storage needs before committing.
+Repeating the full pilot installation would cost an estimated $86,993 for equipment and setup. Get quotes and check the power and storage needs before committing.

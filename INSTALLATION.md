@@ -8,18 +8,26 @@ Our team will compare models available at build time. Use the same questions in 
 
 Qwen 4 is one candidate. We’ll compare two versions on the same computer to see whether using more memory helps people find better sources.
 
+### Sizing for the busiest hour
+
+Each AI computer needs at least 124 GB of RAM. Plan for independent conversations on separate machines. Each machine needs its own model and memory. Route each conversation to one machine and check permissions on every request.
+
+For Community One, assume 5% of 500 residents ask at once. Allow 94 GB for the model, 16 GB for the system and 14 GB per active chat with long records. Four chats would need about 166 GB on the busiest computer. At four per machine, 25 simultaneous chats need seven 256 GB Mac Studios. A 128 GB machine fits just one long chat under these assumptions.
+
+Use borrowed or rented hardware to compare one, four and eight simultaneous chats. The [desktop comparison](https://youtu.be/dkITChVXii0?t=635) shows why adding users can slow replies. Test 25 concurrent long searches across the proposed installation, including the time to first word and the slowest complete reply. Repeat with one computer offline and measure the queue. Check backup power, cooling, Wi-Fi and recovery with the host. Revise the [budget](FUNDING.md) if the equipment fails those tests.
+
 ### Computer options
 
 | Option | Planning price | Decision |
 | --- | ---: | --- |
-| Existing or smaller computer | $0 or $3,000 allowance | For communities of 50 to 500 residents, start with the equipment on site. Measure peak demand with the model, database and app running together. |
+| Existing or alternative computer, 124 GB minimum | $0 or $3,000 allowance | For communities of 50 to 500 residents, start with the equipment on site. Measure peak demand with the model, database and app running together. |
 | NVIDIA DGX Spark, 128 GB | $6,950 | Test the compressed model on its shared CPU and GPU memory. The $2,549 saving only counts if the Linux setup meets the same requirements for speed, privacy and recovery. |
-| Mac Studio M5 Ultra, 256 GB, 1 TB SSD | $9,499 | The pilot budget rounds this option to $9,500. We’ll test it before buying. The GPU can use the same memory as the CPU. That gives us room to compare both model versions on one machine while Convex serves the phones. |
-| Mac Studio M5 Ultra, 512 GB | $22,299 | Consider only if the 256 GB system runs out of memory under a realistic load. Extra memory alone won't fix slow answers. This option needs another $12,800 or a revised budget. |
+| Mac Studio M5 Ultra, 256 GB, 1 TB SSD | $9,499 | Allow for seven at $66,493 in total. Confirm peak performance before purchase. |
+| Mac Studio M5 Ultra, 512 GB | $22,299 | Consider only if the 256 GB system runs out of memory under a realistic load. Extra memory alone won't fix slow answers. This option needs another $12,800 per computer or a revised budget. |
 
 Try each computer with the app and database running. Use the same sample records and questions each time. Check what happens when as many people use it at once as residents expect on a busy day. Compare a smaller model and ordinary search. Record how long people wait, including the slowest answers, and how much memory and electricity the system uses.
 
-Choose the least expensive system that meets the agreed targets. Compare accuracy in each language, time saved and three years of power, support and repair costs. If simple search works equally well, keep it and price a smaller computer. We’ll publish the results before recommending a purchase.
+Choose the least expensive system that meets the agreed targets. Compare accuracy in each language, time saved and three years of power, support and repair costs. If simple search works equally well, price that separately. We’ll publish the results before recommending a purchase.
 
 The plan below assumes a Mac. A Mac with an encrypted drive waits at the unlock screen when power returns, so someone has to unlock it. We’ll test a restart after a power cut, including unlocking the drives, starting Docker and signing in without access to the internet. For the Spark, use Linux disk encryption and systemd timers. Verify driver and model compatibility and repeat the offline recovery test on that hardware.
 

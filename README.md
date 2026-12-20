@@ -20,11 +20,11 @@ We’re looking for one off-grid community of 50 to 500 residents. The app will 
 
 Our founders work full time on Birthright. **Ayo Paradis Adesanya** leads engineering. **Angelica Jill Paradis** leads the pilot.
 
-We’re raising [US$321,400 for Community One](FUNDING.md). The six months start once we have funding and a host agreement. Today’s prototype runs on one computer with fictional records.
+We’re raising [US$379,182 for Community One](FUNDING.md). The six months start once we have funding and a host agreement. Today’s prototype runs on one computer with fictional records.
 
 ## What would your community pay?
 
-The pilot budget includes building the software. The [community calculator](https://www.ourbirthrightai.com/sovereign-ai/#costs) estimates what it would cost to install and run it afterwards. With the smaller computer and existing Wi-Fi and internet, the starting estimate for 50 residents is $4,500 to set up and $196 a year to run. [See the assumptions and optional costs](FUNDING.md#what-another-community-would-pay).
+The pilot budget includes building the software and installing seven 256 GB Mac Studios. We’re planning for 25 people searching long records at once. We’ll test that load before buying. The [community calculator](https://www.ourbirthrightai.com/sovereign-ai/#costs) estimates what it would cost to install and run it afterwards. With one 128 GB DGX Spark and existing Wi-Fi and internet, the starting estimate for 50 residents is $8,450 to set up and $196 a year to run. [See the assumptions and optional costs](FUNDING.md#what-another-community-would-pay).
 
 ## Explore Birthright AI
 

@@ -1,6 +1,6 @@
 # Community One
 
-We’re seeking [US$321,400](FUNDING.md) to build, install and hand over a working system to one community. The six months start when we have funding and a host agreement.
+We’re seeking [US$379,182](FUNDING.md) to build, install and hand over a working system to one community. The six months start when we have funding and a host agreement.
 
 ## What we’ll build
 
@@ -47,7 +47,9 @@ Agree on [who controls the knowledge](RIGHTS.md) before anyone contributes. Foll
 
 ## What will it cost to keep running?
 
-For sites where one smaller computer is enough, we’ll test whether residents can set up the system for under $5,000 and spend $200 to $600 a year on electricity and encrypted backups. The [community budget](FUNDING.md#what-another-community-would-pay) separates paid help and replacement savings. The calculator covers 50 to 500 residents. Before recommending equipment, we need to see how many people use it at once, how much they store and what it takes to keep it running.
+We’ve budgeted $86,993 to install seven 256 GB Mac Studios and equip the site. At 500 residents, we’re planning for 25 people searching long records at once. Each computer would serve up to four people. We’ll test this assumption before ordering.
+
+For a later installation with 50 residents and three simultaneous short questions, the [calculator](https://www.ourbirthrightai.com/sovereign-ai/#costs) estimates $8,450 to set up and $196 a year to run. The [community budget](FUNDING.md#what-another-community-would-pay) lists optional costs and busier scenarios.
 
 ## Tests before we buy equipment
 
@@ -55,7 +57,7 @@ These checks cost little and none needs the pilot computer.
 
 1. **Phones.** Test both [connection options](INSTALLATION.md) on four phones, including iPhone and Android, on Wi-Fi without internet. Check sign-in, access resets and blocking a lost phone. Try the app stores on both platforms and direct installation from the community’s computer on Android.
 2. **Power cut.** Cut the power, restore it and time how long it takes someone other than our engineer to unlock the drive and bring every service back.
-3. **Several people at once.** Send realistic questions with long sources from one, four and eight people together. Record the wait before the first word. Borrow or rent hardware for this.
+3. **Several people at once.** Send realistic questions with long sources from one, four and eight people together. Test 25 simultaneous searches across the proposed seven computers. Record the wait before the first word and time to finish each reply. Borrow or rent hardware for this.
 4. **Database.** Run Convex on Postgres and on its built-in storage for several weeks with the network unplugged. Deploy, export, restore into an empty folder and restart after a long shutdown.
 5. **Backups.** Measure the site’s upload speed. Complete one backup to the local drive and the cloud, then have a caretaker restore everything.
 6. **Languages.** Collect a few hundred real questions, including some with no answer. Compare word search, meaning search and both together in each language residents use.
